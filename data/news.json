@@ -3,30 +3,40 @@
     "fox": {
       "items": [
         {
-          "title": "Lee Majors dead at 87",
-          "link": "https://www.foxnews.com/us/lee-majors-dead-87",
-          "pubDate": "2026-12-13T08:09:07-05:00"
+          "title": "Robert Pattinson says fiancée Suki Waterhouse told him 'be a man' before landing James Bond role",
+          "link": "https://www.foxnews.com/entertainment/robert-pattinson-fiancee-suki-waterhouse-told-him-be-man-landing-james-bond-role",
+          "pubDate": "2026-12-13T23:41:16-05:00"
         },
         {
-          "title": "Two landscapers vanish from Oregon rental home, leaving phones, dog behind before woman's body washes ashore",
-          "link": "https://www.foxnews.com/us/two-landscapers-vanish-oregon-rental-home-leaving-phones-dog-before-womans-body-washes-ashore",
-          "pubDate": "2026-12-13T08:00:59-05:00"
+          "title": "Georgia mayor escorted from meeting after refusing to give up gavel as council adopts ouster charges",
+          "link": "https://www.foxnews.com/politics/georgia-mayor-escorted-meeting-refusing-give-gavel-council-adopts-ouster-charges",
+          "pubDate": "2026-12-13T22:28:15-05:00"
         },
         {
-          "title": "Lech Walesa reflects on Poland's triumph over communism and warns a new generation against its return",
-          "link": "https://www.foxnews.com/world/lech-walesa-reflects-polands-triumph-over-communism-warns-new-generation-against-its-return",
-          "pubDate": "2026-12-13T08:00:55-05:00"
+          "title": "Rams' Kyren Williams explains will always preach wearing Q-Collar to teammates: 'You have to protect yourself'",
+          "link": "https://www.foxnews.com/outkick-sports/rams-kyren-williams-explains-will-always-preach-wearing-q-collar-teammates-protect-yourself",
+          "pubDate": "2026-12-13T22:23:21-05:00"
         },
         {
-          "title": "Doctor shares 9 overlooked aging mistakes that go far beyond diet and exercise",
-          "link": "https://www.foxnews.com/health/doctor-shares-9-overlooked-aging-mistakes-far-beyond-diet-exercise",
-          "pubDate": "2026-12-13T08:00:29-05:00"
+          "title": "Trump meets Saudi defense chief in Florida amid Iran blockade, Houthi strikes",
+          "link": "https://www.foxnews.com/politics/trump-meets-saudi-defense-chief-florida-amid-iran-blockade-houthi-strikes",
+          "pubDate": "2026-12-13T22:09:24-05:00"
         }
       ],
-      "updated": "2026-12-13T13:20:16.066437+00:00"
+      "updated": "2026-12-14T05:00:01.524685+00:00"
     },
     "wowhead": {
       "items": [
+        {
+          "title": "Fun, but Needs Tweaks: Holy Paladin Patch 12.2 Tier Set Review",
+          "link": "https://www.wowhead.com/news=384215/fun-but-needs-tweaks-holy-paladin-patch-12-2-tier-set-review",
+          "pubDate": "2026-12-13T13:00:00-06:00"
+        },
+        {
+          "title": "Strong, but Not Rotationally Impactful: Devourer Demon Hunter Patch 12.2 Tier Set Review",
+          "link": "https://www.wowhead.com/news=384214/strong-but-not-rotationally-impactful-devourer-demon-hunter-patch-12-2-tier-set",
+          "pubDate": "2026-12-13T09:00:00-06:00"
+        },
         {
           "title": "Interesting, but Bugged: Unholy Death Knight Patch 12.2 Tier Set Review",
           "link": "https://www.wowhead.com/news=384206/interesting-but-bugged-unholy-death-knight-patch-12-2-tier-set-review",
@@ -36,19 +46,9 @@
           "title": "Lackluster Gameplay Implications: Survival Patch 12.2 Tier Set Review",
           "link": "https://www.wowhead.com/news=384205/lackluster-gameplay-implications-survival-patch-12-2-tier-set-review",
           "pubDate": "2026-12-12T09:00:00-06:00"
-        },
-        {
-          "title": "Holy Paladin, Restoration Shaman and Warrior Buffs Coming Next Week - Upcoming WoW: Forever Class Tuning Incoming",
-          "link": "https://www.wowhead.com/news=384207/holy-paladin-and-restoration-shaman-buffs-coming-next-week-upcoming-wow-forever",
-          "pubDate": "2026-12-11T23:56:26-06:00"
-        },
-        {
-          "title": "More Talebound Nerfs on Normal Difficulty - Patch 12.1.7 Hotfixes for December 11th",
-          "link": "https://www.wowhead.com/news=384204/more-talebound-nerfs-on-normal-difficulty-patch-12-1-7-hotfixes-for-december",
-          "pubDate": "2026-12-11T20:29:25-06:00"
         }
       ],
-      "updated": "2026-12-13T13:20:16.136198+00:00"
+      "updated": "2026-12-14T05:00:02.185484+00:00"
     }
   }
 }
