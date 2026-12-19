@@ -3,30 +3,40 @@
     "fox": {
       "items": [
         {
-          "title": "Arby's manager accused of spitting in customer's food, allegedly giving her herpes, argues saliva isn't poison",
-          "link": "https://www.foxnews.com/us/arbys-manager-accused-spitting-customers-food-allegedly-giving-herpes-argues-saliva-isnt-poison",
-          "pubDate": "2026-12-18T19:56:32-05:00"
+          "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
+          "link": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
+          "pubDate": "2026-12-18T23:56:30-05:00"
         },
         {
-          "title": "Fox News True Crime Newsletter: Luigi Mangione sentence, Natalee Holloway killing, Delphi murders",
-          "link": "https://www.foxnews.com/us/fox-news-true-crime-newsletter-luigi-mangione-sentence-natalee-holloway-killing-delphi-murders",
-          "pubDate": "2026-12-18T19:55:07-05:00"
+          "title": "BYU fans storm field after wild back-and-forth win over Indiana seals first CFP victory in program history",
+          "link": "https://www.foxnews.com/outkick-sports/byu-fans-storm-field-wild-back-and-forth-win-indiana-seals-first-cfp-victory-program-history",
+          "pubDate": "2026-12-18T23:53:06-05:00"
         },
         {
-          "title": "Minnesota Legislature drops Easter from official calendar while keeping Eid, Passover breaks",
-          "link": "https://www.foxnews.com/politics/minnesota-legislature-drops-easter-official-calendar-keeping-eid-passover-breaks",
-          "pubDate": "2026-12-18T19:15:34-05:00"
+          "title": "Roberto Martínez poised to become US men's national team coach after Mauricio Pochettino's departure: reports",
+          "link": "https://www.foxnews.com/outkick-sports/roberto-martinez-poised-become-us-mens-national-team-coach-after-mauricio-pochettino-departure-reports",
+          "pubDate": "2026-12-18T22:38:04-05:00"
         },
         {
-          "title": "Los Angeles Rams head coach Sean McVay shuts down retirement rumors amid disappointing season",
-          "link": "https://www.foxnews.com/outkick-sports/los-angeles-rams-head-coach-sean-mcvay-shuts-down-retirement-rumors-amid-disappointing-season",
-          "pubDate": "2026-12-18T18:50:22-05:00"
+          "title": "Michigan deputies shot in standoff after welfare check; gunman killed after hours-long police response",
+          "link": "https://www.foxnews.com/us/michigan-deputies-shot-standoff-welfare-check-gunman-killed-hours-long-police-response",
+          "pubDate": "2026-12-18T21:49:19-05:00"
         }
       ],
-      "updated": "2026-12-19T01:14:42.649785+00:00"
+      "updated": "2026-12-19T06:12:06.576335+00:00"
     },
     "wowhead": {
       "items": [
+        {
+          "title": "Paladin & Warlock Apprentice Riding Fixed in Today's WoW: Forever Hotfixes",
+          "link": "https://www.wowhead.com/news=384307/paladin-and-warlock-apprentice-riding-fixed-in-todays-wow-forever-hotfixes",
+          "pubDate": "2026-12-18T19:52:49-06:00"
+        },
+        {
+          "title": "Magnitude and Frequency of Recent Changes Will Not Be the Norm - A Message from the WoW: Forever Team",
+          "link": "https://www.wowhead.com/news=384306/magnitude-and-frequency-of-recent-changes-will-not-be-the-norm-a-message-from",
+          "pubDate": "2026-12-18T19:28:19-06:00"
+        },
         {
           "title": "New Red Eye Customization Available for Blood Elves in Patch 12.2",
           "link": "https://www.wowhead.com/news=384229/new-red-eye-customization-available-for-blood-elves-in-patch-12-2",
@@ -36,19 +46,9 @@
           "title": "Latest Items Discovered in WoW: Forever - More Barrow Deeps Raid Drops",
           "link": "https://www.wowhead.com/news=384295/latest-items-discovered-in-wow-forever-more-barrow-deeps-raid-drops",
           "pubDate": "2026-12-18T16:15:31-06:00"
-        },
-        {
-          "title": "Another Secret Quest Chain Discovered in WoW: Forever",
-          "link": "https://www.wowhead.com/news=384301/another-secret-quest-chain-discovered-in-wow-forever",
-          "pubDate": "2026-12-18T16:08:31-06:00"
-        },
-        {
-          "title": "[FIXED] NA Auction House Suddenly Disabled in WoW: Forever",
-          "link": "https://www.wowhead.com/news=384304/auction-house-disabled-in-wow-forever",
-          "pubDate": "2026-12-18T13:09:48-06:00"
         }
       ],
-      "updated": "2026-12-19T01:14:43.183697+00:00"
+      "updated": "2026-12-19T06:12:07.104535+00:00"
     }
   }
 }
